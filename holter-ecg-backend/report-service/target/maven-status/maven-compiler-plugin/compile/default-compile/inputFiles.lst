@@ -1,9 +1,0 @@
-C:\Users\Sampa\OneDrive\Desktop\TRIECG\holter-ecg-backend\report-service\src\main\java\com\triecg\holter\reportservice\config\WebConfig.java
-C:\Users\Sampa\OneDrive\Desktop\TRIECG\holter-ecg-backend\report-service\src\main\java\com\triecg\holter\reportservice\controller\ReportController.java
-C:\Users\Sampa\OneDrive\Desktop\TRIECG\holter-ecg-backend\report-service\src\main\java\com\triecg\holter\reportservice\dto\ReportRequest.java
-C:\Users\Sampa\OneDrive\Desktop\TRIECG\holter-ecg-backend\report-service\src\main\java\com\triecg\holter\reportservice\dto\SavedStripDTO.java
-C:\Users\Sampa\OneDrive\Desktop\TRIECG\holter-ecg-backend\report-service\src\main\java\com\triecg\holter\reportservice\entity\Report.java
-C:\Users\Sampa\OneDrive\Desktop\TRIECG\holter-ecg-backend\report-service\src\main\java\com\triecg\holter\reportservice\ReportServiceApplication.java
-C:\Users\Sampa\OneDrive\Desktop\TRIECG\holter-ecg-backend\report-service\src\main\java\com\triecg\holter\reportservice\repository\ReportRepository.java
-C:\Users\Sampa\OneDrive\Desktop\TRIECG\holter-ecg-backend\report-service\src\main\java\com\triecg\holter\reportservice\service\PdfReportGenerator.java
-C:\Users\Sampa\OneDrive\Desktop\TRIECG\holter-ecg-backend\report-service\src\main\java\com\triecg\holter\reportservice\service\ReportService.java

@@ -1,0 +1,10 @@
+com\triecg\holter\reportservice\config\WebConfig.class
+com\triecg\holter\reportservice\dto\SavedStripDTO.class
+com\triecg\holter\reportservice\service\ReportService.class
+com\triecg\holter\reportservice\entity\Report.class
+com\triecg\holter\reportservice\dto\ReportRequest.class
+com\triecg\holter\reportservice\service\PdfReportGenerator$ClinicalHeaderFooter.class
+com\triecg\holter\reportservice\service\PdfReportGenerator.class
+com\triecg\holter\reportservice\ReportServiceApplication.class
+com\triecg\holter\reportservice\controller\ReportController.class
+com\triecg\holter\reportservice\repository\ReportRepository.class

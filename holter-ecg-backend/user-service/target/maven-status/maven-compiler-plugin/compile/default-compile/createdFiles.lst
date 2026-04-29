@@ -1,0 +1,11 @@
+com\triecg\holter\userservice\controller\AuthController.class
+com\triecg\holter\userservice\repository\UserRepository.class
+com\triecg\holter\userservice\security\SecurityConfig.class
+com\triecg\holter\userservice\service\UserService.class
+com\triecg\holter\userservice\UserServiceApplication.class
+com\triecg\holter\userservice\dto\ResetPasswordRequest.class
+com\triecg\holter\userservice\security\JwtUtil.class
+com\triecg\holter\userservice\dto\AuthResponse.class
+com\triecg\holter\userservice\dto\LoginRequest.class
+com\triecg\holter\userservice\dto\RegisterRequest.class
+com\triecg\holter\userservice\entity\User.class
